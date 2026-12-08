@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424643852375",
+    "project_id": "patungankos-269bd",
+    "storage_bucket": "patungankos-269bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424643852375:android:a470364e216971278c4b12",
+        "android_client_info": {
+          "package_name": "com.example.patungankos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmKkw1-VtUUDsdxKBWT24DzGnEHaAZHCY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
