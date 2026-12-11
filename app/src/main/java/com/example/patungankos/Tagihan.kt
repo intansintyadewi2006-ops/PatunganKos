@@ -7,6 +7,7 @@ data class Tagihan(
     val jumlahPenghuni: Int = 1,
     val patunganPerOrang: Int = 0,
     val penalang: String = "",
+    val statusAnggota: Map<String, String> = emptyMap(),
     val statusLunas: Boolean = false,
     val waktuInput: Long = 0L
 )
