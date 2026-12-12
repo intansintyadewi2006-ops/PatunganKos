@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="140"
+    android:viewportHeight="140">
+    <!-- Pastel Circle Backdrop -->
+    <path
+        android:fillColor="#FAD2E1"
+        android:pathData="M70,10 A60,60 0 1,0 70,130 A60,60 0 1,0 70,10 Z" />
+    <path
+        android:fillColor="#FDE4CF"
+        android:fillAlpha="0.65"
+        android:pathData="M70,10 A60,60 0 0,1 130,70 A60,60 0 0,1 70,130 Z" />
+    <!-- Decorative Dots -->
+    <path
+        android:fillColor="#EDE9FE"
+        android:pathData="M24,34 A9,9 0 1,0 24,52 A9,9 0 1,0 24,34 Z" />
+    <path
+        android:fillColor="#E0F2FE"
+        android:pathData="M116,96 A7,7 0 1,0 116,110 A7,7 0 1,0 116,96 Z" />
+    <!-- House Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#E2E8F0"
+        android:strokeWidth="1.5"
+        android:pathData="M38,62 L102,62 L102,108 Q102,114 96,114 L44,114 Q38,114 38,108 Z" />
+    <!-- Coral Roof -->
+    <path
+        android:fillColor="#F28482"
+        android:pathData="M70,30 L28,64 L112,64 Z" />
+    <!-- Door -->
+    <path
+        android:fillColor="#FAD2E1"
+        android:pathData="M61,84 Q61,79 66,79 L74,79 Q79,79 79,84 L79,114 L61,114 Z" />
+    <!-- Windows -->
+    <path
+        android:fillColor="#E0F2FE"
+        android:pathData="M45,73 L56,73 L56,84 L45,84 Z" />
+    <path
+        android:fillColor="#E0F2FE"
+        android:pathData="M84,73 L95,73 L95,84 L84,84 Z" />
+    <!-- Coin Badge -->
+    <path
+        android:fillColor="#FEF3C7"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M104,34 A12,12 0 1,0 104,58 A12,12 0 1,0 104,34 Z" />
+</vector>
