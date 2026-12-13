@@ -1,5 +1,6 @@
 package com.example.patungankos
 
+import android.annotation.SuppressLint
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
@@ -13,6 +14,7 @@ class AnggotaAdapter(
 
     private val data = mutableListOf<Anggota>()
 
+    @SuppressLint("NotifyDataSetChanged")
     fun submit(list: List<Anggota>) {
         data.clear()
         data.addAll(list)

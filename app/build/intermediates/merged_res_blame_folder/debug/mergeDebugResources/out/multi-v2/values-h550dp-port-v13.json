@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.patungankos.app-mergeDebugResources-41:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
+            "outputFile": "com.example.patungankos.app-mergeDebugResources-2:/values-h550dp-port-v13/values-h550dp-port-v13.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\dudun\\.gradle\\caches\\9.5.0\\transforms\\000ec855db334f2dd048a1ba2f85c723\\transformed\\material-1.14.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
+                    "source": "C:\\Users\\Kadek Intan\\.gradle\\caches\\9.5.0\\transforms\\000ec855db334f2dd048a1ba2f85c723\\transformed\\material-1.14.0\\res\\values-h550dp-port-v13\\values-h550dp-port-v13.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

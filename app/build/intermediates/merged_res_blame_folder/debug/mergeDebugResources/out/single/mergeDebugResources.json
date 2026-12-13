@@ -1,182 +1,182 @@
 [
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_add.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_add.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-hdpi/ic_launcher.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-xhdpi_ic_launcher_round.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-xhdpi/ic_launcher_round.webp"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_badge_role.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_badge_role.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/layout_item_tagihan.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/layout/item_tagihan.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_circle_avatar_lavender.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_circle_avatar_lavender.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_icon_btn_danger.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_icon_btn_danger.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-anydpi_ic_launcher.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-anydpi/ic_launcher.xml"
+        "merged": "com.example.patungankos.app-debug-4:/layout_activity_login.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/layout/activity_login.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_badge_menunggu.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_badge_menunggu.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_lock.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_lock.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_badge_role.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_badge_role.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_add.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_add.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/xml_backup_rules.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/xml/backup_rules.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-xxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-xxxhdpi/ic_launcher_round.webp"
+        "merged": "com.example.patungankos.app-debug-4:/xml_backup_rules.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/xml/backup_rules.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_chevron_down.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_chevron_down.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-mdpi/ic_launcher.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-hdpi_ic_launcher.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-hdpi/ic_launcher.webp"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-mdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-xxxhdpi_ic_launcher.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-xxxhdpi/ic_launcher.webp"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_icon_btn_white.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_icon_btn_white.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_lock.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_lock.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_logout.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_logout.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/layout_item_anggota.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/layout/item_anggota.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_circle_avatar.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_circle_avatar.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_people.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_people.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_input_rounded.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_input_rounded.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-mdpi_ic_launcher.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-mdpi/ic_launcher.webp"
+        "merged": "com.example.patungankos.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/layout/activity_main.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_badge_belum_bayar.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_badge_belum_bayar.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_circle_avatar_lavender.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_circle_avatar_lavender.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_preview_peach.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_preview_peach.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-xxhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_icon_btn_danger.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_icon_btn_danger.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_input_subtle.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_input_subtle.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/layout_activity_login.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/layout/activity_login.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-anydpi/ic_launcher.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_icon_btn_white.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_icon_btn_white.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_badge_belum_bayar.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_badge_belum_bayar.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_logout.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_logout.xml"
+        "merged": "com.example.patungankos.app-debug-4:/layout_activity_anggota.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/layout/activity_anggota.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-xhdpi_ic_launcher.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-xhdpi/ic_launcher.webp"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-anydpi/ic_launcher_round.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_back.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_back.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-hdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_badge_lunas.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_badge_lunas.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_badge_lunas.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_badge_lunas.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/layout_dialog_tambah_tagihan.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/layout/dialog_tambah_tagihan.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-xhdpi/ic_launcher_round.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_hero_gradient.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_hero_gradient.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_house_pastel.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_house_pastel.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-hdpi_ic_launcher_round.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-hdpi/ic_launcher_round.webp"
+        "merged": "com.example.patungankos.app-debug-4:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/xml/data_extraction_rules.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_house_pastel.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_house_pastel.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_user.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_user.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/layout_activity_anggota.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/layout/activity_anggota.xml"
+        "merged": "com.example.patungankos.app-debug-4:/layout_dialog_tambah_tagihan.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/layout/dialog_tambah_tagihan.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/xml_data_extraction_rules.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/xml/data_extraction_rules.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_gallon.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_gallon.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-anydpi_ic_launcher_round.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-anydpi/ic_launcher_round.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_people.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_people.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/layout_activity_main.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/layout/activity_main.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_delete.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_delete.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_icon_box_lavender.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_icon_box_lavender.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_badge_menunggu.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_badge_menunggu.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_user.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_user.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_launcher_foreground.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_launcher_background.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_launcher_background.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_hero_gradient.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_hero_gradient.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_input_rounded.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_input_rounded.xml"
+        "merged": "com.example.patungankos.app-debug-4:/layout_item_tagihan.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/layout/item_tagihan.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-mdpi_ic_launcher_round.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-mdpi/ic_launcher_round.webp"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_icon_box_lavender.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_icon_box_lavender.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_gallon.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_gallon.xml"
+        "merged": "com.example.patungankos.app-debug-4:/layout_item_anggota.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/layout/item_anggota.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-xxhdpi/ic_launcher_round.webp"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_back.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_back.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/mipmap-xxhdpi_ic_launcher.webp.flat",
-        "source": "com.example.patungankos.app-main-45:/mipmap-xxhdpi/ic_launcher.webp"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-xxxhdpi/ic_launcher.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_circle_avatar.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_circle_avatar.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_launcher_background.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_launcher_foreground.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_launcher_foreground.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_bg_preview_peach.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/bg_preview_peach.xml"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_bg_input_subtle.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/bg_input_subtle.xml"
+        "merged": "com.example.patungankos.app-debug-4:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.patungankos.app-main-6:/mipmap-xhdpi/ic_launcher.webp"
     },
     {
-        "merged": "com.example.patungankos.app-debug-43:/drawable_ic_delete.xml.flat",
-        "source": "com.example.patungankos.app-main-45:/drawable/ic_delete.xml"
+        "merged": "com.example.patungankos.app-debug-4:/drawable_ic_chevron_down.xml.flat",
+        "source": "com.example.patungankos.app-main-6:/drawable/ic_chevron_down.xml"
     }
 ]
