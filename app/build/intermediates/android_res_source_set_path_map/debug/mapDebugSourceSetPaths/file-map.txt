@@ -1,0 +1,9 @@
+com.example.patungankos.app-pngs-0 C:\Users\dudun\AndroidStudioProjects\PatunganKos\app\build\generated\res\pngs\debug
+com.example.patungankos.app-res-1 C:\Users\dudun\AndroidStudioProjects\PatunganKos\app\build\generated\res\processDebugGoogleServices
+com.example.patungankos.app-updated_navigation_xml-2 C:\Users\dudun\AndroidStudioProjects\PatunganKos\app\build\generated\updated_navigation_xml\debug
+com.example.patungankos.app-packageDebugResources-3 C:\Users\dudun\AndroidStudioProjects\PatunganKos\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.patungankos.app-packageDebugResources-4 C:\Users\dudun\AndroidStudioProjects\PatunganKos\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.patungankos.app-debug-5 C:\Users\dudun\AndroidStudioProjects\PatunganKos\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.patungankos.app-debug-6 C:\Users\dudun\AndroidStudioProjects\PatunganKos\app\src\debug\res
+com.example.patungankos.app-main-7 C:\Users\dudun\AndroidStudioProjects\PatunganKos\app\src\main\res
+gradleHome-0 C:\Users\dudun\.gradle
