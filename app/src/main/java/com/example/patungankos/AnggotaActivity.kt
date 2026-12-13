@@ -3,6 +3,7 @@ package com.example.patungankos
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
+import android.widget.ImageButton
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
@@ -16,6 +17,10 @@ class AnggotaActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_anggota)
+
+        findViewById<ImageButton>(R.id.btnBackAnggota).setOnClickListener {
+            finish()
+        }
 
         val namaAktif = getSharedPreferences("sesi", MODE_PRIVATE).getString("nama", "") ?: ""
 
@@ -43,8 +48,8 @@ class AnggotaActivity : AppCompatActivity() {
             onError = { Toast.makeText(this, it, Toast.LENGTH_SHORT).show() }
         )
 
-        val etNama = findViewById<EditText>(R.id.etNamaAnggota)
-        val etPass = findViewById<EditText>(R.id.etPasswordAnggota)
+        val etNama = findViewById<EditText>(R.id.etNamaAnggotaBaru)
+        val etPass = findViewById<EditText>(R.id.etPasswordAnggotaBaru)
 
         findViewById<Button>(R.id.btnTambahAnggota).setOnClickListener {
             val n = etNama.text.toString().trim()
